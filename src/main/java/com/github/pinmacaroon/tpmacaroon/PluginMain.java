@@ -21,6 +21,7 @@ public final class PluginMain extends JavaPlugin {
             .setMajorVersion(0)
             .setMinorVersion(0)
             .setPatchVersion(1)
+            .setBuildMetadata("1", "21", "11")
             .build();
     public static Logger LOGGER;
     public static FileConfiguration CONFIG;

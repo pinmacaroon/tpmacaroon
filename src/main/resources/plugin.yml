@@ -1,5 +1,5 @@
 name: tpmacaroon
-version: '0.0.1'
+version: '0.0.1+1.21.11'
 main: com.github.pinmacaroon.tpmacaroon.PluginMain
 load: STARTUP
 authors: [ pin ]
